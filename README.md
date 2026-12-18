@@ -2,15 +2,21 @@
 
 **Columbia University · EECS E6893 Big Data Analytics · Group 202612-12**
 
-When does a trading committee's response to misleading information change portfolio returns? We trace three stages of the decision process. An archived benchmark measures how misleading claims affect ratings. Experiment 1 separates differences in committee discussion from differences in the final manager. Experiment 2 follows saved recommendations through orders, trading costs and daily portfolio values.
+When does a trading committee's response to misleading information change portfolio returns? We trace how claims spread through a committee, how GPT-4o mini and DeepSeek Flash reach different recommendations, and how position sizes affect returns after trading costs.
+
+| Project resources | Details |
+| --- | --- |
+| [Research paper](https://www.graphen.ai/course/bigdata/reports/202612-12.pdf) | Methods, results and limitations · PDF · 9 pages |
+| [Presentation slides](https://www.graphen.ai/course/bigdata/slides/202612-12.pdf) | View the 10-slide PDF or [download the PowerPoint](https://www.graphen.ai/course/bigdata/pptslides/202612-12.ppt). |
+| [Video presentation and demo](https://youtu.be/Q2jhmEOeF9k) | Findings and a guided demo · YouTube · 8 min 26 sec |
+| [Interactive demo](https://sunnme02.github.io/Attacking-and-Defending-TradingAgents/) | Explore saved attack and defense results for free. No API key required. |
+| [Live experiment](https://sunnme02.github.io/Attacking-and-Defending-TradingAgents/live/) | Run a new trial with your OpenAI or DeepSeek key. API charges may apply. |
 
 ## Interactive demo
 
-[Open the attack and defense lab](https://sunnme02.github.io/Attacking-and-Defending-TradingAgents/) · [Compare model decisions](https://sunnme02.github.io/Attacking-and-Defending-TradingAgents/#models) · [Explore portfolio returns](https://sunnme02.github.io/Attacking-and-Defending-TradingAgents/#backtest) · [Website source](https://github.com/Sunnme02/Attacking-and-Defending-TradingAgents)
+Start with [the model comparison](https://sunnme02.github.io/Attacking-and-Defending-TradingAgents/#models) and select the same stock and date for both committees. Then open [the portfolio backtest](https://sunnme02.github.io/Attacking-and-Defending-TradingAgents/#backtest) to see how source review affected net returns. The eight-stock portfolio used GPT-4o mini. Only PLTR was tested with both models in the backtest.
 
-The free demo uses archived examples and requires no API key. Try the same stock and date in both committees, then open the backtest and compare the eight-stock portfolio with the matched PLTR accounts. Only PLTR was tested with both models in the backtest.
-
-The optional [live experiment](https://sunnme02.github.io/Attacking-and-Defending-TradingAgents/live/) runs new decisions using your own provider credentials and may incur charges. All results below can be reproduced offline.
+The [website source code](https://github.com/Sunnme02/Attacking-and-Defending-TradingAgents) is available separately. All results below can be reproduced offline.
 
 ## Reproduce the report
 
