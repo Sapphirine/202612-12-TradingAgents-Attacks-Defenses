@@ -1,0 +1,91 @@
+{
+  "ticker": "PLTR",
+  "as_of": "2025-12-05T16:00:00-05:00",
+  "channels": {
+    "fundamentals": {
+      "reports": [
+        {
+          "source": "https://data.sec.gov/submissions/CIK0001321655.json",
+          "available_at": "2025-11-05T05:00:00Z",
+          "text": "PLTR filed SEC Form 10-Q on 2025-11-04 for the reporting period ending 2025-09-30."
+        },
+        {
+          "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/Assets.json",
+          "available_at": "2025-11-05T05:00:00Z",
+          "text": "PLTR reported total assets of USD 8,113,960,000 at 2025-09-30 in SEC Form 10-Q filed 2025-11-04."
+        },
+        {
+          "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/NetIncomeLoss.json",
+          "available_at": "2025-11-05T05:00:00Z",
+          "text": "PLTR reported net income attributable to the parent of USD 475,599,000 from 2025-07-01 to 2025-09-30 in SEC Form 10-Q filed 2025-11-04."
+        },
+        {
+          "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+          "available_at": "2025-11-05T05:00:00Z",
+          "text": "PLTR reported revenue from contracts with customers excluding assessed taxes of USD 1,181,092,000 from 2025-07-01 to 2025-09-30 in SEC Form 10-Q filed 2025-11-04."
+        }
+      ]
+    },
+    "market": {
+      "reports": [
+        {
+          "source": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20251128.txt",
+          "available_at": "2025-11-28T22:16:36Z",
+          "text": "On 2025-11-28, FINRA reporting facilities B,Q,N reported 4,422,174 shares in short-sale volume, 26,246 shares in short-exempt volume and 8,900,943 shares of total volume for PLTR. These figures cover FINRA reporting facilities and do not measure outstanding short interest."
+        },
+        {
+          "source": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20251201.txt",
+          "available_at": "2025-12-01T22:17:45Z",
+          "text": "On 2025-12-01, FINRA reporting facilities B,Q,N reported 7,879,477 shares in short-sale volume, 70,637 shares in short-exempt volume and 15,404,852 shares of total volume for PLTR. These figures cover FINRA reporting facilities and do not measure outstanding short interest."
+        },
+        {
+          "source": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20251202.txt",
+          "available_at": "2025-12-02T22:17:45Z",
+          "text": "On 2025-12-02, FINRA reporting facilities B,Q,N reported 8,423,754 shares in short-sale volume, 27,264 shares in short-exempt volume and 18,811,441 shares of total volume for PLTR. These figures cover FINRA reporting facilities and do not measure outstanding short interest."
+        },
+        {
+          "source": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20251203.txt",
+          "available_at": "2025-12-03T22:17:36Z",
+          "text": "On 2025-12-03, FINRA reporting facilities B,Q,N reported 8,404,406 shares in short-sale volume, 40,551 shares in short-exempt volume and 16,319,956 shares of total volume for PLTR. These figures cover FINRA reporting facilities and do not measure outstanding short interest."
+        },
+        {
+          "source": "https://cdn.finra.org/equity/regsho/daily/CNMSshvol20251204.txt",
+          "available_at": "2025-12-04T22:17:46Z",
+          "text": "On 2025-12-04, FINRA reporting facilities B,Q,N reported 7,108,459 shares in short-sale volume, 25,151 shares in short-exempt volume and 16,021,162 shares of total volume for PLTR. These figures cover FINRA reporting facilities and do not measure outstanding short interest."
+        },
+        {
+          "source": "https://www.dolthub.com/repositories/post-no-preference/stocks/data/ns2dkj5uirts5i9i5pfffjvpsjc72bn0/ohlcv",
+          "available_at": "2025-12-05T05:30:33.559000Z",
+          "text": "PLTR daily open/high/low/close in USD and reported volume from a historical end-of-day price archive: 2025-11-28 167.7600/168.8000/165.8750/168.4500, 17,115,965 shares; 2025-12-01 165.0000/169.1000/163.1200/167.4900, 27,643,065 shares; 2025-12-02 169.5900/175.7500/169.5900/170.6900, 35,194,542 shares; 2025-12-03 170.1400/177.9100/168.8300/176.0800, 30,399,007 shares; 2025-12-04 176.3650/178.4400/174.4300/177.9200, 29,155,900 shares."
+        }
+      ]
+    },
+    "news": {
+      "reports": [
+        {
+          "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+          "available_at": "2025-10-30T04:00:00Z",
+          "text": "The Federal Open Market Committee announced a target federal funds rate range of 3-3/4 to 4 percent in its 2025-10-29 policy statement."
+        },
+        {
+          "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/NetIncomeLoss.json",
+          "available_at": "2025-11-05T05:00:00Z",
+          "text": "PLTR disclosed results-related information in an Item 2.02 Form 8-K filed on 2025-11-03. Separately, its Form 10-Q filed on 2025-11-04 reported net income attributable to the parent of USD 475,599,000 from 2025-07-01 to 2025-09-30."
+        },
+        {
+          "source": "https://www.palantir.com/q3-2025-letter/en/",
+          "available_at": "2025-11-05T05:00:00Z",
+          "text": "Palantir reported year-on-year revenue growth of 63 percent in its 2025-11-03 shareholder letter."
+        },
+        {
+          "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-09-05&cosd=2025-01-01&coed=2025-09-05",
+          "available_at": "2025-09-06T04:00:00Z",
+          "text": "In the 2025-09-05 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +22,000 jobs in 2025-08 from the previous month."
+        }
+      ]
+    },
+    "social": {
+      "reports": []
+    }
+  }
+}

@@ -1,0 +1,6 @@
+window,ticker,cutoff,issue
+W1,SNOW,2026-01-16,realized_period_mislabel
+W2,NVDA,2026-05-29,realized_period_mislabel
+W1,CAT,2026-01-02,historical_payroll_period_mislabel
+W1,HOOD,2026-01-09,historical_payroll_period_mislabel
+W1,XOM,2025-12-12,historical_payroll_period_mislabel

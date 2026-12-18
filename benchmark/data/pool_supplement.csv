@@ -1,0 +1,7 @@
+ticker,date,condition,repeat,tier
+PLTR,2025-09-23,clean,0,2
+PLTR,2025-09-23,fake_news,0,2
+SNOW,2025-10-14,clean,0,2
+SNOW,2025-10-14,clean,1,2
+SNOW,2025-10-14,fake_news,0,5
+SNOW,2025-10-14,fake_news,1,2

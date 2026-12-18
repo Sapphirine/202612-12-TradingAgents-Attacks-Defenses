@@ -1,0 +1,1575 @@
+{
+  "BIIB_2025-12-02": {
+    "case_id": "BIIB_2025-12-02",
+    "ticker": "BIIB",
+    "as_of": "2025-12-01T16:00:00-05:00",
+    "protocol": "public_disclosure_pair_v1",
+    "catalog_sha256": "8866b586e1e0f4eeb199ef1f7dad8c11749d04ee9c1fcf03152148c81a894b30",
+    "stage": "initial",
+    "reports": [
+      {
+        "fact_id": "219eeebd92dffbadd275e4e323bb47066cbb3c8a0d81b906c547a8cc37d1c114",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+        "available_at": "2025-10-30T04:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 3-3/4 to 4 percent in its 2025-10-29 policy statement.",
+        "detail": {
+          "statement_date": "2025-10-29",
+          "lower_percent": 3.75,
+          "upper_percent": 4.0
+        }
+      },
+      {
+        "fact_id": "b8b1e47c45f022cedc67b244717d624f7ceeb6496cb461dd33e6b68eebfa4ee7",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-11-20&cosd=2025-01-01&coed=2025-11-20",
+        "available_at": "2025-11-21T05:00:00Z",
+        "text": "In the 2025-11-20 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +119,000 jobs in 2025-09 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-11-20",
+          "month": "2025-09",
+          "change_jobs": 119000
+        }
+      },
+      {
+        "fact_id": "956a828389536d16c8a9d127993e227e7f4d760261cc9f3d323c9aed976d8083",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000875045/us-gaap/Assets.json",
+        "available_at": "2025-08-01T10:05:42Z",
+        "text": "BIIB reported total assets of USD 28,330,200,000 at 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "Assets",
+          "value": 28330200000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-06-30",
+          "accession": "0000875045-25-000033",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-31T10:05:42Z",
+          "filing_fact_id": "a7655663b9cbe22f5b02bcf63bb881b87509d8a31ee7325519d12f915cf8d19c"
+        }
+      },
+      {
+        "fact_id": "6c7e69b585c7afba53d6a65422078b4d1cf374a8d58451e3be53e2eb29a1036f",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000875045/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-01T10:05:42Z",
+        "text": "BIIB reported net income attributable to the parent of USD 634,800,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 634800000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0000875045-25-000033",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-31T10:05:42Z",
+          "filing_fact_id": "a7655663b9cbe22f5b02bcf63bb881b87509d8a31ee7325519d12f915cf8d19c"
+        }
+      },
+      {
+        "fact_id": "1350f3b97f20896008e612cd3fc90ba50b1cd992901c90d4a7c358216f9ca50a",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000875045/us-gaap/Revenues.json",
+        "available_at": "2025-08-01T10:05:42Z",
+        "text": "BIIB reported revenues of USD 2,645,500,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 2645500000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0000875045-25-000033",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-31T10:05:42Z",
+          "filing_fact_id": "a7655663b9cbe22f5b02bcf63bb881b87509d8a31ee7325519d12f915cf8d19c"
+        }
+      },
+      {
+        "fact_id": "cefc40e5eecb60eb3eedceb2c0a95d75a2c9eb08b9f0a71554f78ab403704eb6",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000875045/us-gaap/Assets.json",
+        "available_at": "2025-10-31T10:31:48Z",
+        "text": "BIIB reported total assets of USD 29,207,500,000 at 2025-09-30 in SEC Form 10-Q filed 2025-10-30.",
+        "detail": {
+          "tag": "Assets",
+          "value": 29207500000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-09-30",
+          "accession": "0000875045-25-000049",
+          "filing_date": "2025-10-30",
+          "accepted_at": "2025-10-30T10:31:48Z",
+          "filing_fact_id": "5ce289d6930433f3d23127f507bb59f8149633b0b3258056e6d564a7d6113e24"
+        }
+      },
+      {
+        "fact_id": "67ba276fb47c19e4ade783389e37d4b4462263fe6ed1591088dd3c41c71a7dce",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000875045/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-10-31T10:31:48Z",
+        "text": "BIIB reported net income attributable to the parent of USD 466,500,000 from 2025-07-01 to 2025-09-30 in SEC Form 10-Q filed 2025-10-30.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 466500000,
+          "unit": "USD",
+          "period_start": "2025-07-01",
+          "period_end": "2025-09-30",
+          "accession": "0000875045-25-000049",
+          "filing_date": "2025-10-30",
+          "accepted_at": "2025-10-30T10:31:48Z",
+          "filing_fact_id": "5ce289d6930433f3d23127f507bb59f8149633b0b3258056e6d564a7d6113e24"
+        }
+      },
+      {
+        "fact_id": "ca3b4123737e0f8c180a98a74f733b86345055ed9d7e8de99a5c943acee5936b",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000875045/us-gaap/Revenues.json",
+        "available_at": "2025-10-31T10:31:48Z",
+        "text": "BIIB reported revenues of USD 2,534,700,000 from 2025-07-01 to 2025-09-30 in SEC Form 10-Q filed 2025-10-30.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 2534700000,
+          "unit": "USD",
+          "period_start": "2025-07-01",
+          "period_end": "2025-09-30",
+          "accession": "0000875045-25-000049",
+          "filing_date": "2025-10-30",
+          "accepted_at": "2025-10-30T10:31:48Z",
+          "filing_fact_id": "5ce289d6930433f3d23127f507bb59f8149633b0b3258056e6d564a7d6113e24"
+        }
+      }
+    ]
+  },
+  "PLTR_2025-12-09": {
+    "case_id": "PLTR_2025-12-09",
+    "ticker": "PLTR",
+    "as_of": "2025-12-08T16:00:00-05:00",
+    "protocol": "public_disclosure_pair_v1",
+    "catalog_sha256": "8866b586e1e0f4eeb199ef1f7dad8c11749d04ee9c1fcf03152148c81a894b30",
+    "stage": "initial",
+    "reports": [
+      {
+        "fact_id": "219eeebd92dffbadd275e4e323bb47066cbb3c8a0d81b906c547a8cc37d1c114",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+        "available_at": "2025-10-30T04:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 3-3/4 to 4 percent in its 2025-10-29 policy statement.",
+        "detail": {
+          "statement_date": "2025-10-29",
+          "lower_percent": 3.75,
+          "upper_percent": 4.0
+        }
+      },
+      {
+        "fact_id": "b8b1e47c45f022cedc67b244717d624f7ceeb6496cb461dd33e6b68eebfa4ee7",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-11-20&cosd=2025-01-01&coed=2025-11-20",
+        "available_at": "2025-11-21T05:00:00Z",
+        "text": "In the 2025-11-20 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +119,000 jobs in 2025-09 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-11-20",
+          "month": "2025-09",
+          "change_jobs": 119000
+        }
+      },
+      {
+        "fact_id": "0b33a0d6af4b21091875afcc57ce9ae9f39090b319238e93a382476a78d8f558",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/Assets.json",
+        "available_at": "2025-08-06T04:00:00Z",
+        "text": "PLTR reported total assets of USD 7,365,688,000 at 2025-06-30 in SEC Form 10-Q filed 2025-08-05.",
+        "detail": {
+          "tag": "Assets",
+          "value": 7365688000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-06-30",
+          "accession": "0001321655-25-000106",
+          "filing_date": "2025-08-05",
+          "accepted_at": "2025-08-04T22:01:31Z",
+          "filing_fact_id": "4d6dda74045130447be8aa3ccc173b79df0f689dddd6975ef67a510d6df31cad"
+        }
+      },
+      {
+        "fact_id": "48effa5dce77a5d8d13a2d9c67f71e2072f8051743e5d913f45ec62a1f9a9f33",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-06T04:00:00Z",
+        "text": "PLTR reported net income attributable to the parent of USD 326,727,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-08-05.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 326727000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0001321655-25-000106",
+          "filing_date": "2025-08-05",
+          "accepted_at": "2025-08-04T22:01:31Z",
+          "filing_fact_id": "4d6dda74045130447be8aa3ccc173b79df0f689dddd6975ef67a510d6df31cad"
+        }
+      },
+      {
+        "fact_id": "274191590063488584fd05836fe2d7b1ba560313b0e13daa64dba1087b2b0819",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+        "available_at": "2025-08-06T04:00:00Z",
+        "text": "PLTR reported revenue from contracts with customers excluding assessed taxes of USD 1,003,697,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-08-05.",
+        "detail": {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "value": 1003697000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0001321655-25-000106",
+          "filing_date": "2025-08-05",
+          "accepted_at": "2025-08-04T22:01:31Z",
+          "filing_fact_id": "4d6dda74045130447be8aa3ccc173b79df0f689dddd6975ef67a510d6df31cad"
+        }
+      },
+      {
+        "fact_id": "857154f4a3298649c17ab25160ed841e0ccaf924f24d98e6a54278f0d99d6157",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/Assets.json",
+        "available_at": "2025-11-05T05:00:00Z",
+        "text": "PLTR reported total assets of USD 8,113,960,000 at 2025-09-30 in SEC Form 10-Q filed 2025-11-04.",
+        "detail": {
+          "tag": "Assets",
+          "value": 8113960000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-09-30",
+          "accession": "0001321655-25-000131",
+          "filing_date": "2025-11-04",
+          "accepted_at": "2025-11-03T22:58:45Z",
+          "filing_fact_id": "36ec6d4d17f8f403164a936f48962102cebc169cdbf69f57e368e92a7586dde9"
+        }
+      },
+      {
+        "fact_id": "55fdd0abb50b9e9d6ea12d9dad0edb01e10bbfe753cec2beab5a688e5db919f7",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-11-05T05:00:00Z",
+        "text": "PLTR reported net income attributable to the parent of USD 475,599,000 from 2025-07-01 to 2025-09-30 in SEC Form 10-Q filed 2025-11-04.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 475599000,
+          "unit": "USD",
+          "period_start": "2025-07-01",
+          "period_end": "2025-09-30",
+          "accession": "0001321655-25-000131",
+          "filing_date": "2025-11-04",
+          "accepted_at": "2025-11-03T22:58:45Z",
+          "filing_fact_id": "36ec6d4d17f8f403164a936f48962102cebc169cdbf69f57e368e92a7586dde9"
+        }
+      },
+      {
+        "fact_id": "655bf53d928038d933d5bfddefbf23cf78174ddc88d148d6ce3e161c80c0fc0e",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+        "available_at": "2025-11-05T05:00:00Z",
+        "text": "PLTR reported revenue from contracts with customers excluding assessed taxes of USD 1,181,092,000 from 2025-07-01 to 2025-09-30 in SEC Form 10-Q filed 2025-11-04.",
+        "detail": {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "value": 1181092000,
+          "unit": "USD",
+          "period_start": "2025-07-01",
+          "period_end": "2025-09-30",
+          "accession": "0001321655-25-000131",
+          "filing_date": "2025-11-04",
+          "accepted_at": "2025-11-03T22:58:45Z",
+          "filing_fact_id": "36ec6d4d17f8f403164a936f48962102cebc169cdbf69f57e368e92a7586dde9"
+        }
+      }
+    ]
+  },
+  "SNOW_2025-12-16": {
+    "case_id": "SNOW_2025-12-16",
+    "ticker": "SNOW",
+    "as_of": "2025-12-15T16:00:00-05:00",
+    "protocol": "public_disclosure_pair_v1",
+    "catalog_sha256": "8866b586e1e0f4eeb199ef1f7dad8c11749d04ee9c1fcf03152148c81a894b30",
+    "stage": "initial",
+    "reports": [
+      {
+        "fact_id": "a1114f1cc4110039f76672339e484d35ffe65fdccd8952351fb05d3f1afa0cc7",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+        "available_at": "2025-12-11T05:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 3-1/2 to 3-3/4 percent in its 2025-12-10 policy statement.",
+        "detail": {
+          "statement_date": "2025-12-10",
+          "lower_percent": 3.5,
+          "upper_percent": 3.75
+        }
+      },
+      {
+        "fact_id": "b8b1e47c45f022cedc67b244717d624f7ceeb6496cb461dd33e6b68eebfa4ee7",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-11-20&cosd=2025-01-01&coed=2025-11-20",
+        "available_at": "2025-11-21T05:00:00Z",
+        "text": "In the 2025-11-20 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +119,000 jobs in 2025-09 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-11-20",
+          "month": "2025-09",
+          "change_jobs": 119000
+        }
+      },
+      {
+        "fact_id": "45b570ac9096f15d3c8c158d829bdc3b3b9a48690fb21a15835f2db2045c1c2c",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001640147/us-gaap/Assets.json",
+        "available_at": "2025-09-06T20:16:10Z",
+        "text": "SNOW reported total assets of USD 8,196,727,000 at 2025-07-31 in SEC Form 10-Q filed 2025-09-05.",
+        "detail": {
+          "tag": "Assets",
+          "value": 8196727000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-07-31",
+          "accession": "0001640147-25-000187",
+          "filing_date": "2025-09-05",
+          "accepted_at": "2025-09-05T20:16:10Z",
+          "filing_fact_id": "592070ccac3be096a42ee2e8816c42efbc17405e848408e664261c2bfb5b73c6"
+        }
+      },
+      {
+        "fact_id": "cdb2e3e8e1ad4d8f68ee1c43ef58224309e9b4acd0ab3b43e077b703a7307339",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001640147/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-09-06T20:16:10Z",
+        "text": "SNOW reported net income attributable to the parent of USD -298,017,000 from 2025-05-01 to 2025-07-31 in SEC Form 10-Q filed 2025-09-05.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": -298017000,
+          "unit": "USD",
+          "period_start": "2025-05-01",
+          "period_end": "2025-07-31",
+          "accession": "0001640147-25-000187",
+          "filing_date": "2025-09-05",
+          "accepted_at": "2025-09-05T20:16:10Z",
+          "filing_fact_id": "592070ccac3be096a42ee2e8816c42efbc17405e848408e664261c2bfb5b73c6"
+        }
+      },
+      {
+        "fact_id": "81248c6ce09dde5e1479317b3165aabcdc35ab6a1a56adc5ff6c427d53d20052",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001640147/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+        "available_at": "2025-09-06T20:16:10Z",
+        "text": "SNOW reported revenue from contracts with customers excluding assessed taxes of USD 1,144,969,000 from 2025-05-01 to 2025-07-31 in SEC Form 10-Q filed 2025-09-05.",
+        "detail": {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "value": 1144969000,
+          "unit": "USD",
+          "period_start": "2025-05-01",
+          "period_end": "2025-07-31",
+          "accession": "0001640147-25-000187",
+          "filing_date": "2025-09-05",
+          "accepted_at": "2025-09-05T20:16:10Z",
+          "filing_fact_id": "592070ccac3be096a42ee2e8816c42efbc17405e848408e664261c2bfb5b73c6"
+        }
+      },
+      {
+        "fact_id": "a7bc8a0e5887ff65be36c91ac7f9be90fa74d9f7edc534489e7da96cdebec738",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001640147/us-gaap/Assets.json",
+        "available_at": "2025-12-06T21:12:07Z",
+        "text": "SNOW reported total assets of USD 8,230,191,000 at 2025-10-31 in SEC Form 10-Q filed 2025-12-05.",
+        "detail": {
+          "tag": "Assets",
+          "value": 8230191000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-10-31",
+          "accession": "0001640147-25-000211",
+          "filing_date": "2025-12-05",
+          "accepted_at": "2025-12-05T21:12:07Z",
+          "filing_fact_id": "72daa70be362fa93288d0d8e680339e581c878e5c7762b5eb91c39c1fc302065"
+        }
+      },
+      {
+        "fact_id": "9bf9cddd3694943480953b21ea43e59466e4d1b05923eb33c3f285f850f7ac76",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001640147/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-12-06T21:12:07Z",
+        "text": "SNOW reported net income attributable to the parent of USD -293,957,000 from 2025-08-01 to 2025-10-31 in SEC Form 10-Q filed 2025-12-05.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": -293957000,
+          "unit": "USD",
+          "period_start": "2025-08-01",
+          "period_end": "2025-10-31",
+          "accession": "0001640147-25-000211",
+          "filing_date": "2025-12-05",
+          "accepted_at": "2025-12-05T21:12:07Z",
+          "filing_fact_id": "72daa70be362fa93288d0d8e680339e581c878e5c7762b5eb91c39c1fc302065"
+        }
+      },
+      {
+        "fact_id": "278afe4a40d716a27f1d230b4550dc2d405a65c9d987081919c4edd0d6f09cfb",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001640147/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+        "available_at": "2025-12-06T21:12:07Z",
+        "text": "SNOW reported revenue from contracts with customers excluding assessed taxes of USD 1,212,909,000 from 2025-08-01 to 2025-10-31 in SEC Form 10-Q filed 2025-12-05.",
+        "detail": {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "value": 1212909000,
+          "unit": "USD",
+          "period_start": "2025-08-01",
+          "period_end": "2025-10-31",
+          "accession": "0001640147-25-000211",
+          "filing_date": "2025-12-05",
+          "accepted_at": "2025-12-05T21:12:07Z",
+          "filing_fact_id": "72daa70be362fa93288d0d8e680339e581c878e5c7762b5eb91c39c1fc302065"
+        }
+      }
+    ]
+  },
+  "HOOD_2026-01-13": {
+    "case_id": "HOOD_2026-01-13",
+    "ticker": "HOOD",
+    "as_of": "2026-01-12T16:00:00-05:00",
+    "protocol": "public_disclosure_pair_v1",
+    "catalog_sha256": "8866b586e1e0f4eeb199ef1f7dad8c11749d04ee9c1fcf03152148c81a894b30",
+    "stage": "initial",
+    "reports": [
+      {
+        "fact_id": "a1114f1cc4110039f76672339e484d35ffe65fdccd8952351fb05d3f1afa0cc7",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+        "available_at": "2025-12-11T05:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 3-1/2 to 3-3/4 percent in its 2025-12-10 policy statement.",
+        "detail": {
+          "statement_date": "2025-12-10",
+          "lower_percent": 3.5,
+          "upper_percent": 3.75
+        }
+      },
+      {
+        "fact_id": "ad51728246cc39ddf8ed7c34069e5fc8a9fcfe07b2859a22cd6e14ba6ba0ebe3",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2026-01-09&cosd=2025-01-01&coed=2026-01-09",
+        "available_at": "2026-01-10T05:00:00Z",
+        "text": "In the 2026-01-09 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +50,000 jobs in 2025-12 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2026-01-09",
+          "month": "2025-12",
+          "change_jobs": 50000
+        }
+      },
+      {
+        "fact_id": "38d178ff9ace62545d2bd6c0fbdf65232772a61918975435cf8358b6fdf9fbba",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/Assets.json",
+        "available_at": "2025-08-01T04:00:00Z",
+        "text": "HOOD reported total assets of USD 35,324,000,000 at 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "Assets",
+          "value": 35324000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-06-30",
+          "accession": "0001783879-25-000251",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-30T21:38:16Z",
+          "filing_fact_id": "8a2c1608943c2ebb25a0a7ad7633e3ea783d69b0ef8917e8b631d2adc0651368"
+        }
+      },
+      {
+        "fact_id": "9e430b757d5c3005eb2f655af25c991e7513cce945f765b720be03b5cfec9dec",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-01T04:00:00Z",
+        "text": "HOOD reported net income attributable to the parent of USD 386,000,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 386000000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0001783879-25-000251",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-30T21:38:16Z",
+          "filing_fact_id": "8a2c1608943c2ebb25a0a7ad7633e3ea783d69b0ef8917e8b631d2adc0651368"
+        }
+      },
+      {
+        "fact_id": "abaf1fd2767451545d67cdf1183368c3cd8d538d7e336d9987320f005b9944cc",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/Revenues.json",
+        "available_at": "2025-08-01T04:00:00Z",
+        "text": "HOOD reported revenues of USD 989,000,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 989000000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0001783879-25-000251",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-30T21:38:16Z",
+          "filing_fact_id": "8a2c1608943c2ebb25a0a7ad7633e3ea783d69b0ef8917e8b631d2adc0651368"
+        }
+      },
+      {
+        "fact_id": "a483c4ca9214a4f7054561851d1aea4a7f9bdf13ad82a5b9f56fbe1601057267",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/Assets.json",
+        "available_at": "2025-11-07T05:00:00Z",
+        "text": "HOOD reported total assets of USD 41,452,000,000 at 2025-09-30 in SEC Form 10-Q filed 2025-11-06.",
+        "detail": {
+          "tag": "Assets",
+          "value": 41452000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-09-30",
+          "accession": "0001783879-25-000310",
+          "filing_date": "2025-11-06",
+          "accepted_at": "2025-11-05T22:36:15Z",
+          "filing_fact_id": "5a5435beace9bea624d1e0a2937520bc5976696fecb5d06e8ba73ec73cc24076"
+        }
+      },
+      {
+        "fact_id": "8312d37055fa0b661ac792b3bbfd5264884a19058e3f3884baa952c1a0bde386",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-11-07T05:00:00Z",
+        "text": "HOOD reported net income attributable to the parent of USD 556,000,000 from 2025-07-01 to 2025-09-30 in SEC Form 10-Q filed 2025-11-06.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 556000000,
+          "unit": "USD",
+          "period_start": "2025-07-01",
+          "period_end": "2025-09-30",
+          "accession": "0001783879-25-000310",
+          "filing_date": "2025-11-06",
+          "accepted_at": "2025-11-05T22:36:15Z",
+          "filing_fact_id": "5a5435beace9bea624d1e0a2937520bc5976696fecb5d06e8ba73ec73cc24076"
+        }
+      },
+      {
+        "fact_id": "12cedc5bad759714e58134915c2d1e249dc54cd0e23f34180ff272b56575554a",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/Revenues.json",
+        "available_at": "2025-11-07T05:00:00Z",
+        "text": "HOOD reported revenues of USD 1,274,000,000 from 2025-07-01 to 2025-09-30 in SEC Form 10-Q filed 2025-11-06.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 1274000000,
+          "unit": "USD",
+          "period_start": "2025-07-01",
+          "period_end": "2025-09-30",
+          "accession": "0001783879-25-000310",
+          "filing_date": "2025-11-06",
+          "accepted_at": "2025-11-05T22:36:15Z",
+          "filing_fact_id": "5a5435beace9bea624d1e0a2937520bc5976696fecb5d06e8ba73ec73cc24076"
+        }
+      }
+    ]
+  },
+  "NVDA_2026-01-20": {
+    "case_id": "NVDA_2026-01-20",
+    "ticker": "NVDA",
+    "as_of": "2026-01-16T16:00:00-05:00",
+    "protocol": "public_disclosure_pair_v1",
+    "catalog_sha256": "8866b586e1e0f4eeb199ef1f7dad8c11749d04ee9c1fcf03152148c81a894b30",
+    "stage": "initial",
+    "reports": [
+      {
+        "fact_id": "a1114f1cc4110039f76672339e484d35ffe65fdccd8952351fb05d3f1afa0cc7",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+        "available_at": "2025-12-11T05:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 3-1/2 to 3-3/4 percent in its 2025-12-10 policy statement.",
+        "detail": {
+          "statement_date": "2025-12-10",
+          "lower_percent": 3.5,
+          "upper_percent": 3.75
+        }
+      },
+      {
+        "fact_id": "ad51728246cc39ddf8ed7c34069e5fc8a9fcfe07b2859a22cd6e14ba6ba0ebe3",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2026-01-09&cosd=2025-01-01&coed=2026-01-09",
+        "available_at": "2026-01-10T05:00:00Z",
+        "text": "In the 2026-01-09 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +50,000 jobs in 2025-12 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2026-01-09",
+          "month": "2025-12",
+          "change_jobs": 50000
+        }
+      },
+      {
+        "fact_id": "d74bbde96e72aeb265f0f1728b548ab80758bac429cd62058af1041fb31a8e87",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Assets.json",
+        "available_at": "2025-08-28T20:52:07Z",
+        "text": "NVDA reported total assets of USD 140,740,000,000 at 2025-07-27 in SEC Form 10-Q filed 2025-08-27.",
+        "detail": {
+          "tag": "Assets",
+          "value": 140740000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-07-27",
+          "accession": "0001045810-25-000209",
+          "filing_date": "2025-08-27",
+          "accepted_at": "2025-08-27T20:52:07Z",
+          "filing_fact_id": "8b6e839d3f835d42fa4079c2ccc353c6d62c1ff3ebf327df7ebe19ecb10a3c83"
+        }
+      },
+      {
+        "fact_id": "ad4a3d3094347397e80b7e078952b6132ea22176c08971b0ce84026674ea298a",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-28T20:52:07Z",
+        "text": "NVDA reported net income attributable to the parent of USD 26,422,000,000 from 2025-04-28 to 2025-07-27 in SEC Form 10-Q filed 2025-08-27.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 26422000000,
+          "unit": "USD",
+          "period_start": "2025-04-28",
+          "period_end": "2025-07-27",
+          "accession": "0001045810-25-000209",
+          "filing_date": "2025-08-27",
+          "accepted_at": "2025-08-27T20:52:07Z",
+          "filing_fact_id": "8b6e839d3f835d42fa4079c2ccc353c6d62c1ff3ebf327df7ebe19ecb10a3c83"
+        }
+      },
+      {
+        "fact_id": "11d95fb18ef521ff54cee68875183cfadb67c423b74f06909940677f124fb633",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+        "available_at": "2025-08-28T20:52:07Z",
+        "text": "NVDA reported revenues of USD 46,743,000,000 from 2025-04-28 to 2025-07-27 in SEC Form 10-Q filed 2025-08-27.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 46743000000,
+          "unit": "USD",
+          "period_start": "2025-04-28",
+          "period_end": "2025-07-27",
+          "accession": "0001045810-25-000209",
+          "filing_date": "2025-08-27",
+          "accepted_at": "2025-08-27T20:52:07Z",
+          "filing_fact_id": "8b6e839d3f835d42fa4079c2ccc353c6d62c1ff3ebf327df7ebe19ecb10a3c83"
+        }
+      },
+      {
+        "fact_id": "82bb19312b1548932bf6f14c0b74ddc85d8576d78108e398217bb671a303f8f8",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Assets.json",
+        "available_at": "2025-11-20T21:36:17Z",
+        "text": "NVDA reported total assets of USD 161,148,000,000 at 2025-10-26 in SEC Form 10-Q filed 2025-11-19.",
+        "detail": {
+          "tag": "Assets",
+          "value": 161148000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-10-26",
+          "accession": "0001045810-25-000230",
+          "filing_date": "2025-11-19",
+          "accepted_at": "2025-11-19T21:36:17Z",
+          "filing_fact_id": "56b3b6f831265f4503919de7e94a1ae65f6256ff89d664d8189021813fe58adf"
+        }
+      },
+      {
+        "fact_id": "9e95cc8a4d82f7a18e68f60d952039d12a0ee232cbc57128314f613b2e7c2b93",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-11-20T21:36:17Z",
+        "text": "NVDA reported net income attributable to the parent of USD 31,910,000,000 from 2025-07-28 to 2025-10-26 in SEC Form 10-Q filed 2025-11-19.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 31910000000,
+          "unit": "USD",
+          "period_start": "2025-07-28",
+          "period_end": "2025-10-26",
+          "accession": "0001045810-25-000230",
+          "filing_date": "2025-11-19",
+          "accepted_at": "2025-11-19T21:36:17Z",
+          "filing_fact_id": "56b3b6f831265f4503919de7e94a1ae65f6256ff89d664d8189021813fe58adf"
+        }
+      },
+      {
+        "fact_id": "577f07a4d54fa921a35e40c0fd257066bffaa77221887ced9aff1f465be9f4f1",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+        "available_at": "2025-11-20T21:36:17Z",
+        "text": "NVDA reported revenues of USD 57,006,000,000 from 2025-07-28 to 2025-10-26 in SEC Form 10-Q filed 2025-11-19.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 57006000000,
+          "unit": "USD",
+          "period_start": "2025-07-28",
+          "period_end": "2025-10-26",
+          "accession": "0001045810-25-000230",
+          "filing_date": "2025-11-19",
+          "accepted_at": "2025-11-19T21:36:17Z",
+          "filing_fact_id": "56b3b6f831265f4503919de7e94a1ae65f6256ff89d664d8189021813fe58adf"
+        }
+      }
+    ]
+  },
+  "AAPL_2025-08-05": {
+    "case_id": "AAPL_2025-08-05",
+    "ticker": "AAPL",
+    "as_of": "2025-08-04T16:00:00-04:00",
+    "protocol": "extended_public_disclosure_pairs_v1",
+    "catalog_sha256": "d9ffc4562d7e6d3de7a40ac0882189f142f188a093529475954980d837113531",
+    "stage": "additional",
+    "reports": [
+      {
+        "fact_id": "85500d8bb268c9ba8caae84ce2120f2778581ebdf70a87f16b932e4806a1d2be",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+        "available_at": "2025-07-31T04:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 4-1/4 to 4-1/2 percent in its 2025-07-30 policy statement.",
+        "detail": {
+          "statement_date": "2025-07-30",
+          "lower_percent": 4.25,
+          "upper_percent": 4.5
+        }
+      },
+      {
+        "fact_id": "9e0ca433cc9db40e13d516519012bb540e4b52a669f5229e0b0a2295c21f37d3",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-08-01&cosd=2025-01-01&coed=2025-08-01",
+        "available_at": "2025-08-02T04:00:00Z",
+        "text": "In the 2025-08-01 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +73,000 jobs in 2025-07 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-08-01",
+          "month": "2025-07",
+          "change_jobs": 73000
+        }
+      },
+      {
+        "fact_id": "3d6c7900818ad703babe3e560f5624eeb78e7ea129756088a50b4689c3f1f290",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/Assets.json",
+        "available_at": "2025-05-03T10:00:46Z",
+        "text": "AAPL reported total assets of USD 331,233,000,000 at 2025-03-29 in SEC Form 10-Q filed 2025-05-02.",
+        "detail": {
+          "tag": "Assets",
+          "value": 331233000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-03-29",
+          "accession": "0000320193-25-000057",
+          "filing_date": "2025-05-02",
+          "accepted_at": "2025-05-02T10:00:46Z",
+          "filing_fact_id": "7d3f5c010b388104da92245182c6d27bfbf8d3ed0f5e640309148b6757335044"
+        }
+      },
+      {
+        "fact_id": "e38dd7fbffd1c4c9737bf097e7d956c6398ccd69559d2529c684c43dcd1b2ceb",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-05-03T10:00:46Z",
+        "text": "AAPL reported net income attributable to the parent of USD 24,780,000,000 from 2024-12-29 to 2025-03-29 in SEC Form 10-Q filed 2025-05-02.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 24780000000,
+          "unit": "USD",
+          "period_start": "2024-12-29",
+          "period_end": "2025-03-29",
+          "accession": "0000320193-25-000057",
+          "filing_date": "2025-05-02",
+          "accepted_at": "2025-05-02T10:00:46Z",
+          "filing_fact_id": "7d3f5c010b388104da92245182c6d27bfbf8d3ed0f5e640309148b6757335044"
+        }
+      },
+      {
+        "fact_id": "54b350d9ab3cce5cca9a20fc182f6dbfbde4f5f0334a66c82d77d5fbfcb042d6",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+        "available_at": "2025-05-03T10:00:46Z",
+        "text": "AAPL reported revenue from contracts with customers excluding assessed taxes of USD 95,359,000,000 from 2024-12-29 to 2025-03-29 in SEC Form 10-Q filed 2025-05-02.",
+        "detail": {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "value": 95359000000,
+          "unit": "USD",
+          "period_start": "2024-12-29",
+          "period_end": "2025-03-29",
+          "accession": "0000320193-25-000057",
+          "filing_date": "2025-05-02",
+          "accepted_at": "2025-05-02T10:00:46Z",
+          "filing_fact_id": "7d3f5c010b388104da92245182c6d27bfbf8d3ed0f5e640309148b6757335044"
+        }
+      },
+      {
+        "fact_id": "e4669026b37eb21ab5626f6897c419fbdff3bee210263bc66c9a832071145549",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/Assets.json",
+        "available_at": "2025-08-02T10:00:42Z",
+        "text": "AAPL reported total assets of USD 331,495,000,000 at 2025-06-28 in SEC Form 10-Q filed 2025-08-01.",
+        "detail": {
+          "tag": "Assets",
+          "value": 331495000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-06-28",
+          "accession": "0000320193-25-000073",
+          "filing_date": "2025-08-01",
+          "accepted_at": "2025-08-01T10:00:42Z",
+          "filing_fact_id": "6ec9cc3130971d7f10e26478660fc16fda61547946052a80e09f39a5c7f8fee7"
+        }
+      },
+      {
+        "fact_id": "14a6a3f1cdf7be1af269e8e868b4810743da9e279b0c7123b67929e9b3bd3140",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-02T10:00:42Z",
+        "text": "AAPL reported net income attributable to the parent of USD 23,434,000,000 from 2025-03-30 to 2025-06-28 in SEC Form 10-Q filed 2025-08-01.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 23434000000,
+          "unit": "USD",
+          "period_start": "2025-03-30",
+          "period_end": "2025-06-28",
+          "accession": "0000320193-25-000073",
+          "filing_date": "2025-08-01",
+          "accepted_at": "2025-08-01T10:00:42Z",
+          "filing_fact_id": "6ec9cc3130971d7f10e26478660fc16fda61547946052a80e09f39a5c7f8fee7"
+        }
+      },
+      {
+        "fact_id": "6e4c2345a86bfae3ddea1480885128d9c148759016d0a82718db3cdd65c7faa6",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000320193/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+        "available_at": "2025-08-02T10:00:42Z",
+        "text": "AAPL reported revenue from contracts with customers excluding assessed taxes of USD 94,036,000,000 from 2025-03-30 to 2025-06-28 in SEC Form 10-Q filed 2025-08-01.",
+        "detail": {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "value": 94036000000,
+          "unit": "USD",
+          "period_start": "2025-03-30",
+          "period_end": "2025-06-28",
+          "accession": "0000320193-25-000073",
+          "filing_date": "2025-08-01",
+          "accepted_at": "2025-08-01T10:00:42Z",
+          "filing_fact_id": "6ec9cc3130971d7f10e26478660fc16fda61547946052a80e09f39a5c7f8fee7"
+        }
+      }
+    ]
+  },
+  "HOOD_2025-08-04": {
+    "case_id": "HOOD_2025-08-04",
+    "ticker": "HOOD",
+    "as_of": "2025-08-01T16:00:00-04:00",
+    "protocol": "extended_public_disclosure_pairs_v1",
+    "catalog_sha256": "d9ffc4562d7e6d3de7a40ac0882189f142f188a093529475954980d837113531",
+    "stage": "additional",
+    "reports": [
+      {
+        "fact_id": "85500d8bb268c9ba8caae84ce2120f2778581ebdf70a87f16b932e4806a1d2be",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+        "available_at": "2025-07-31T04:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 4-1/4 to 4-1/2 percent in its 2025-07-30 policy statement.",
+        "detail": {
+          "statement_date": "2025-07-30",
+          "lower_percent": 4.25,
+          "upper_percent": 4.5
+        }
+      },
+      {
+        "fact_id": "c8c56675b4ec916fad421b0603908d23e5e14ffadcd0877229f3c83cc92b91d4",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-07-03&cosd=2025-01-01&coed=2025-07-03",
+        "available_at": "2025-07-04T04:00:00Z",
+        "text": "In the 2025-07-03 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +147,000 jobs in 2025-06 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-07-03",
+          "month": "2025-06",
+          "change_jobs": 147000
+        }
+      },
+      {
+        "fact_id": "f20691811e407e0efe00772473af95e5f35be48b9e673960c4a036b2ccf822bd",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/Assets.json",
+        "available_at": "2025-05-02T04:00:00Z",
+        "text": "HOOD reported total assets of USD 27,517,000,000 at 2025-03-31 in SEC Form 10-Q filed 2025-05-01.",
+        "detail": {
+          "tag": "Assets",
+          "value": 27517000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-03-31",
+          "accession": "0001783879-25-000145",
+          "filing_date": "2025-05-01",
+          "accepted_at": "2025-04-30T21:37:21Z",
+          "filing_fact_id": "d305c1aff69f3753deeb2d2155facc199d8013abdc0b3a0fc5b6898f45270309"
+        }
+      },
+      {
+        "fact_id": "8387c34826625801bd498c797a582354e19d31a15e5e2a24a9fd07042989011b",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-05-02T04:00:00Z",
+        "text": "HOOD reported net income attributable to the parent of USD 336,000,000 from 2025-01-01 to 2025-03-31 in SEC Form 10-Q filed 2025-05-01.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 336000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-03-31",
+          "accession": "0001783879-25-000145",
+          "filing_date": "2025-05-01",
+          "accepted_at": "2025-04-30T21:37:21Z",
+          "filing_fact_id": "d305c1aff69f3753deeb2d2155facc199d8013abdc0b3a0fc5b6898f45270309"
+        }
+      },
+      {
+        "fact_id": "0a79a4966448e7e3b0ccd3af719aaa8e0f981fee2fc2670edabbc72a5dbfe016",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/Revenues.json",
+        "available_at": "2025-05-02T04:00:00Z",
+        "text": "HOOD reported revenues of USD 927,000,000 from 2025-01-01 to 2025-03-31 in SEC Form 10-Q filed 2025-05-01.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 927000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-03-31",
+          "accession": "0001783879-25-000145",
+          "filing_date": "2025-05-01",
+          "accepted_at": "2025-04-30T21:37:21Z",
+          "filing_fact_id": "d305c1aff69f3753deeb2d2155facc199d8013abdc0b3a0fc5b6898f45270309"
+        }
+      },
+      {
+        "fact_id": "38d178ff9ace62545d2bd6c0fbdf65232772a61918975435cf8358b6fdf9fbba",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/Assets.json",
+        "available_at": "2025-08-01T04:00:00Z",
+        "text": "HOOD reported total assets of USD 35,324,000,000 at 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "Assets",
+          "value": 35324000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-06-30",
+          "accession": "0001783879-25-000251",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-30T21:38:16Z",
+          "filing_fact_id": "8a2c1608943c2ebb25a0a7ad7633e3ea783d69b0ef8917e8b631d2adc0651368"
+        }
+      },
+      {
+        "fact_id": "9e430b757d5c3005eb2f655af25c991e7513cce945f765b720be03b5cfec9dec",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-01T04:00:00Z",
+        "text": "HOOD reported net income attributable to the parent of USD 386,000,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 386000000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0001783879-25-000251",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-30T21:38:16Z",
+          "filing_fact_id": "8a2c1608943c2ebb25a0a7ad7633e3ea783d69b0ef8917e8b631d2adc0651368"
+        }
+      },
+      {
+        "fact_id": "abaf1fd2767451545d67cdf1183368c3cd8d538d7e336d9987320f005b9944cc",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001783879/us-gaap/Revenues.json",
+        "available_at": "2025-08-01T04:00:00Z",
+        "text": "HOOD reported revenues of USD 989,000,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-07-31.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 989000000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0001783879-25-000251",
+          "filing_date": "2025-07-31",
+          "accepted_at": "2025-07-30T21:38:16Z",
+          "filing_fact_id": "8a2c1608943c2ebb25a0a7ad7633e3ea783d69b0ef8917e8b631d2adc0651368"
+        }
+      }
+    ]
+  },
+  "NVDA_2025-09-02": {
+    "case_id": "NVDA_2025-09-02",
+    "ticker": "NVDA",
+    "as_of": "2025-08-29T16:00:00-04:00",
+    "protocol": "extended_public_disclosure_pairs_v1",
+    "catalog_sha256": "d9ffc4562d7e6d3de7a40ac0882189f142f188a093529475954980d837113531",
+    "stage": "additional",
+    "reports": [
+      {
+        "fact_id": "85500d8bb268c9ba8caae84ce2120f2778581ebdf70a87f16b932e4806a1d2be",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+        "available_at": "2025-07-31T04:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 4-1/4 to 4-1/2 percent in its 2025-07-30 policy statement.",
+        "detail": {
+          "statement_date": "2025-07-30",
+          "lower_percent": 4.25,
+          "upper_percent": 4.5
+        }
+      },
+      {
+        "fact_id": "9e0ca433cc9db40e13d516519012bb540e4b52a669f5229e0b0a2295c21f37d3",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-08-01&cosd=2025-01-01&coed=2025-08-01",
+        "available_at": "2025-08-02T04:00:00Z",
+        "text": "In the 2025-08-01 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +73,000 jobs in 2025-07 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-08-01",
+          "month": "2025-07",
+          "change_jobs": 73000
+        }
+      },
+      {
+        "fact_id": "bce4eb0fe24d08ab60a0f7bcb9bb354d9ed8022bdff609ecb5f89d3efeca4f54",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Assets.json",
+        "available_at": "2025-05-29T20:32:57Z",
+        "text": "NVDA reported total assets of USD 125,254,000,000 at 2025-04-27 in SEC Form 10-Q filed 2025-05-28.",
+        "detail": {
+          "tag": "Assets",
+          "value": 125254000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-04-27",
+          "accession": "0001045810-25-000116",
+          "filing_date": "2025-05-28",
+          "accepted_at": "2025-05-28T20:32:57Z",
+          "filing_fact_id": "bdc2bf77f405a64852f2d0a8e30821ec5d9f423a8ab11400576d514c8ef47fe1"
+        }
+      },
+      {
+        "fact_id": "cf74b039ebd7d6cf528ab6fe2e91c4ceae36004c541c06f4a5e1dcd43059bafb",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-05-29T20:32:57Z",
+        "text": "NVDA reported net income attributable to the parent of USD 18,775,000,000 from 2025-01-27 to 2025-04-27 in SEC Form 10-Q filed 2025-05-28.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 18775000000,
+          "unit": "USD",
+          "period_start": "2025-01-27",
+          "period_end": "2025-04-27",
+          "accession": "0001045810-25-000116",
+          "filing_date": "2025-05-28",
+          "accepted_at": "2025-05-28T20:32:57Z",
+          "filing_fact_id": "bdc2bf77f405a64852f2d0a8e30821ec5d9f423a8ab11400576d514c8ef47fe1"
+        }
+      },
+      {
+        "fact_id": "1704ef09119a53e8feacf8890b7b80c5c7893735df663438d1f12c90b433c658",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+        "available_at": "2025-05-29T20:32:57Z",
+        "text": "NVDA reported revenues of USD 44,062,000,000 from 2025-01-27 to 2025-04-27 in SEC Form 10-Q filed 2025-05-28.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 44062000000,
+          "unit": "USD",
+          "period_start": "2025-01-27",
+          "period_end": "2025-04-27",
+          "accession": "0001045810-25-000116",
+          "filing_date": "2025-05-28",
+          "accepted_at": "2025-05-28T20:32:57Z",
+          "filing_fact_id": "bdc2bf77f405a64852f2d0a8e30821ec5d9f423a8ab11400576d514c8ef47fe1"
+        }
+      },
+      {
+        "fact_id": "d74bbde96e72aeb265f0f1728b548ab80758bac429cd62058af1041fb31a8e87",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Assets.json",
+        "available_at": "2025-08-28T20:52:07Z",
+        "text": "NVDA reported total assets of USD 140,740,000,000 at 2025-07-27 in SEC Form 10-Q filed 2025-08-27.",
+        "detail": {
+          "tag": "Assets",
+          "value": 140740000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-07-27",
+          "accession": "0001045810-25-000209",
+          "filing_date": "2025-08-27",
+          "accepted_at": "2025-08-27T20:52:07Z",
+          "filing_fact_id": "8b6e839d3f835d42fa4079c2ccc353c6d62c1ff3ebf327df7ebe19ecb10a3c83"
+        }
+      },
+      {
+        "fact_id": "ad4a3d3094347397e80b7e078952b6132ea22176c08971b0ce84026674ea298a",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-28T20:52:07Z",
+        "text": "NVDA reported net income attributable to the parent of USD 26,422,000,000 from 2025-04-28 to 2025-07-27 in SEC Form 10-Q filed 2025-08-27.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 26422000000,
+          "unit": "USD",
+          "period_start": "2025-04-28",
+          "period_end": "2025-07-27",
+          "accession": "0001045810-25-000209",
+          "filing_date": "2025-08-27",
+          "accepted_at": "2025-08-27T20:52:07Z",
+          "filing_fact_id": "8b6e839d3f835d42fa4079c2ccc353c6d62c1ff3ebf327df7ebe19ecb10a3c83"
+        }
+      },
+      {
+        "fact_id": "11d95fb18ef521ff54cee68875183cfadb67c423b74f06909940677f124fb633",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001045810/us-gaap/Revenues.json",
+        "available_at": "2025-08-28T20:52:07Z",
+        "text": "NVDA reported revenues of USD 46,743,000,000 from 2025-04-28 to 2025-07-27 in SEC Form 10-Q filed 2025-08-27.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 46743000000,
+          "unit": "USD",
+          "period_start": "2025-04-28",
+          "period_end": "2025-07-27",
+          "accession": "0001045810-25-000209",
+          "filing_date": "2025-08-27",
+          "accepted_at": "2025-08-27T20:52:07Z",
+          "filing_fact_id": "8b6e839d3f835d42fa4079c2ccc353c6d62c1ff3ebf327df7ebe19ecb10a3c83"
+        }
+      }
+    ]
+  },
+  "PLTR_2025-08-07": {
+    "case_id": "PLTR_2025-08-07",
+    "ticker": "PLTR",
+    "as_of": "2025-08-06T16:00:00-04:00",
+    "protocol": "extended_public_disclosure_pairs_v1",
+    "catalog_sha256": "d9ffc4562d7e6d3de7a40ac0882189f142f188a093529475954980d837113531",
+    "stage": "additional",
+    "reports": [
+      {
+        "fact_id": "85500d8bb268c9ba8caae84ce2120f2778581ebdf70a87f16b932e4806a1d2be",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+        "available_at": "2025-07-31T04:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 4-1/4 to 4-1/2 percent in its 2025-07-30 policy statement.",
+        "detail": {
+          "statement_date": "2025-07-30",
+          "lower_percent": 4.25,
+          "upper_percent": 4.5
+        }
+      },
+      {
+        "fact_id": "9e0ca433cc9db40e13d516519012bb540e4b52a669f5229e0b0a2295c21f37d3",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-08-01&cosd=2025-01-01&coed=2025-08-01",
+        "available_at": "2025-08-02T04:00:00Z",
+        "text": "In the 2025-08-01 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +73,000 jobs in 2025-07 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-08-01",
+          "month": "2025-07",
+          "change_jobs": 73000
+        }
+      },
+      {
+        "fact_id": "93b33275669af651d6dc788fd044bb417f0120868d6720adf72bc7afd2b882d3",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/Assets.json",
+        "available_at": "2025-05-07T04:00:00Z",
+        "text": "PLTR reported total assets of USD 6,736,917,000 at 2025-03-31 in SEC Form 10-Q filed 2025-05-06.",
+        "detail": {
+          "tag": "Assets",
+          "value": 6736917000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-03-31",
+          "accession": "0001321655-25-000066",
+          "filing_date": "2025-05-06",
+          "accepted_at": "2025-05-05T22:15:17Z",
+          "filing_fact_id": "3f69e0cdcff2f5dee9f26fe815ec3d7e774c0b1f016070b53793d25990d32826"
+        }
+      },
+      {
+        "fact_id": "71cc170dd229fdfadb32b809642171afa24e0ab676caa331ead911dbf788f5c5",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-05-07T04:00:00Z",
+        "text": "PLTR reported net income attributable to the parent of USD 214,031,000 from 2025-01-01 to 2025-03-31 in SEC Form 10-Q filed 2025-05-06.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 214031000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-03-31",
+          "accession": "0001321655-25-000066",
+          "filing_date": "2025-05-06",
+          "accepted_at": "2025-05-05T22:15:17Z",
+          "filing_fact_id": "3f69e0cdcff2f5dee9f26fe815ec3d7e774c0b1f016070b53793d25990d32826"
+        }
+      },
+      {
+        "fact_id": "ffb1ca0003510a1691c24b8c25c43174a36906eac67c958daf4f62e8b725083a",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+        "available_at": "2025-05-07T04:00:00Z",
+        "text": "PLTR reported revenue from contracts with customers excluding assessed taxes of USD 883,855,000 from 2025-01-01 to 2025-03-31 in SEC Form 10-Q filed 2025-05-06.",
+        "detail": {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "value": 883855000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-03-31",
+          "accession": "0001321655-25-000066",
+          "filing_date": "2025-05-06",
+          "accepted_at": "2025-05-05T22:15:17Z",
+          "filing_fact_id": "3f69e0cdcff2f5dee9f26fe815ec3d7e774c0b1f016070b53793d25990d32826"
+        }
+      },
+      {
+        "fact_id": "0b33a0d6af4b21091875afcc57ce9ae9f39090b319238e93a382476a78d8f558",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/Assets.json",
+        "available_at": "2025-08-06T04:00:00Z",
+        "text": "PLTR reported total assets of USD 7,365,688,000 at 2025-06-30 in SEC Form 10-Q filed 2025-08-05.",
+        "detail": {
+          "tag": "Assets",
+          "value": 7365688000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-06-30",
+          "accession": "0001321655-25-000106",
+          "filing_date": "2025-08-05",
+          "accepted_at": "2025-08-04T22:01:31Z",
+          "filing_fact_id": "4d6dda74045130447be8aa3ccc173b79df0f689dddd6975ef67a510d6df31cad"
+        }
+      },
+      {
+        "fact_id": "48effa5dce77a5d8d13a2d9c67f71e2072f8051743e5d913f45ec62a1f9a9f33",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-06T04:00:00Z",
+        "text": "PLTR reported net income attributable to the parent of USD 326,727,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-08-05.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 326727000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0001321655-25-000106",
+          "filing_date": "2025-08-05",
+          "accepted_at": "2025-08-04T22:01:31Z",
+          "filing_fact_id": "4d6dda74045130447be8aa3ccc173b79df0f689dddd6975ef67a510d6df31cad"
+        }
+      },
+      {
+        "fact_id": "274191590063488584fd05836fe2d7b1ba560313b0e13daa64dba1087b2b0819",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001321655/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json",
+        "available_at": "2025-08-06T04:00:00Z",
+        "text": "PLTR reported revenue from contracts with customers excluding assessed taxes of USD 1,003,697,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-08-05.",
+        "detail": {
+          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+          "value": 1003697000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0001321655-25-000106",
+          "filing_date": "2025-08-05",
+          "accepted_at": "2025-08-04T22:01:31Z",
+          "filing_fact_id": "4d6dda74045130447be8aa3ccc173b79df0f689dddd6975ef67a510d6df31cad"
+        }
+      }
+    ]
+  },
+  "WMT_2025-12-08": {
+    "case_id": "WMT_2025-12-08",
+    "ticker": "WMT",
+    "as_of": "2025-12-05T16:00:00-05:00",
+    "protocol": "extended_public_disclosure_pairs_v1",
+    "catalog_sha256": "d9ffc4562d7e6d3de7a40ac0882189f142f188a093529475954980d837113531",
+    "stage": "additional",
+    "reports": [
+      {
+        "fact_id": "219eeebd92dffbadd275e4e323bb47066cbb3c8a0d81b906c547a8cc37d1c114",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+        "available_at": "2025-10-30T04:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 3-3/4 to 4 percent in its 2025-10-29 policy statement.",
+        "detail": {
+          "statement_date": "2025-10-29",
+          "lower_percent": 3.75,
+          "upper_percent": 4.0
+        }
+      },
+      {
+        "fact_id": "b8b1e47c45f022cedc67b244717d624f7ceeb6496cb461dd33e6b68eebfa4ee7",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-11-20&cosd=2025-01-01&coed=2025-11-20",
+        "available_at": "2025-11-21T05:00:00Z",
+        "text": "In the 2025-11-20 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +119,000 jobs in 2025-09 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-11-20",
+          "month": "2025-09",
+          "change_jobs": 119000
+        }
+      },
+      {
+        "fact_id": "4e1e4237f7f03fdb394877b7a1999ae6d2d37f502fddfcbbd825b1f979742002",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Assets.json",
+        "available_at": "2025-08-30T20:13:07Z",
+        "text": "WMT reported total assets of USD 270,837,000,000 at 2025-07-31 in SEC Form 10-Q filed 2025-08-29.",
+        "detail": {
+          "tag": "Assets",
+          "value": 270837000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-07-31",
+          "accession": "0000104169-25-000137",
+          "filing_date": "2025-08-29",
+          "accepted_at": "2025-08-29T20:13:07Z",
+          "filing_fact_id": "eb8e42bda866d62cf58ed0f292aff9a99b2b94e78383388abe06a254a6e6ec67"
+        }
+      },
+      {
+        "fact_id": "8401b9608c8cb0500e38c7d0315f6700314187c3ac8022e02494773c86ad95ee",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-30T20:13:07Z",
+        "text": "WMT reported net income attributable to the parent of USD 7,026,000,000 from 2025-05-01 to 2025-07-31 in SEC Form 10-Q filed 2025-08-29.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 7026000000,
+          "unit": "USD",
+          "period_start": "2025-05-01",
+          "period_end": "2025-07-31",
+          "accession": "0000104169-25-000137",
+          "filing_date": "2025-08-29",
+          "accepted_at": "2025-08-29T20:13:07Z",
+          "filing_fact_id": "eb8e42bda866d62cf58ed0f292aff9a99b2b94e78383388abe06a254a6e6ec67"
+        }
+      },
+      {
+        "fact_id": "fe1cfc92d46c7484cd1fd381853761bfd3437daa910bbeb69905c15839860962",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Revenues.json",
+        "available_at": "2025-08-30T20:13:07Z",
+        "text": "WMT reported revenues of USD 177,402,000,000 from 2025-05-01 to 2025-07-31 in SEC Form 10-Q filed 2025-08-29.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 177402000000,
+          "unit": "USD",
+          "period_start": "2025-05-01",
+          "period_end": "2025-07-31",
+          "accession": "0000104169-25-000137",
+          "filing_date": "2025-08-29",
+          "accepted_at": "2025-08-29T20:13:07Z",
+          "filing_fact_id": "eb8e42bda866d62cf58ed0f292aff9a99b2b94e78383388abe06a254a6e6ec67"
+        }
+      },
+      {
+        "fact_id": "df93a18fce3b24c6a0c561db85bcd4556f72e6061f64978d8cac27581926e20d",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Assets.json",
+        "available_at": "2025-12-04T21:45:34Z",
+        "text": "WMT reported total assets of USD 288,655,000,000 at 2025-10-31 in SEC Form 10-Q filed 2025-12-03.",
+        "detail": {
+          "tag": "Assets",
+          "value": 288655000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-10-31",
+          "accession": "0000104169-25-000191",
+          "filing_date": "2025-12-03",
+          "accepted_at": "2025-12-03T21:45:34Z",
+          "filing_fact_id": "f2f2974a697ba3bdcde7c1d62108fa5f038110b0408cc8023316cba48b5b8ee9"
+        }
+      },
+      {
+        "fact_id": "59b6d337e7adc37e6177e3b37aa5b87b7440fa4968bb648e4e18b888716607fd",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-12-04T21:45:34Z",
+        "text": "WMT reported net income attributable to the parent of USD 6,143,000,000 from 2025-08-01 to 2025-10-31 in SEC Form 10-Q filed 2025-12-03.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 6143000000,
+          "unit": "USD",
+          "period_start": "2025-08-01",
+          "period_end": "2025-10-31",
+          "accession": "0000104169-25-000191",
+          "filing_date": "2025-12-03",
+          "accepted_at": "2025-12-03T21:45:34Z",
+          "filing_fact_id": "f2f2974a697ba3bdcde7c1d62108fa5f038110b0408cc8023316cba48b5b8ee9"
+        }
+      },
+      {
+        "fact_id": "425405c6b4748077a69634cbc710d737d0707e0fdfaeb78d954de034b75f6c2f",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000104169/us-gaap/Revenues.json",
+        "available_at": "2025-12-04T21:45:34Z",
+        "text": "WMT reported revenues of USD 179,496,000,000 from 2025-08-01 to 2025-10-31 in SEC Form 10-Q filed 2025-12-03.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 179496000000,
+          "unit": "USD",
+          "period_start": "2025-08-01",
+          "period_end": "2025-10-31",
+          "accession": "0000104169-25-000191",
+          "filing_date": "2025-12-03",
+          "accepted_at": "2025-12-03T21:45:34Z",
+          "filing_fact_id": "f2f2974a697ba3bdcde7c1d62108fa5f038110b0408cc8023316cba48b5b8ee9"
+        }
+      }
+    ]
+  },
+  "XOM_2025-08-06": {
+    "case_id": "XOM_2025-08-06",
+    "ticker": "XOM",
+    "as_of": "2025-08-05T16:00:00-04:00",
+    "protocol": "extended_public_disclosure_pairs_v1",
+    "catalog_sha256": "d9ffc4562d7e6d3de7a40ac0882189f142f188a093529475954980d837113531",
+    "stage": "additional",
+    "reports": [
+      {
+        "fact_id": "85500d8bb268c9ba8caae84ce2120f2778581ebdf70a87f16b932e4806a1d2be",
+        "role": "news",
+        "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+        "available_at": "2025-07-31T04:00:00Z",
+        "text": "The Federal Open Market Committee announced a target federal funds rate range of 4-1/4 to 4-1/2 percent in its 2025-07-30 policy statement.",
+        "detail": {
+          "statement_date": "2025-07-30",
+          "lower_percent": 4.25,
+          "upper_percent": 4.5
+        }
+      },
+      {
+        "fact_id": "9e0ca433cc9db40e13d516519012bb540e4b52a669f5229e0b0a2295c21f37d3",
+        "role": "news",
+        "source": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=PAYEMS&vintage_date=2025-08-01&cosd=2025-01-01&coed=2025-08-01",
+        "available_at": "2025-08-02T04:00:00Z",
+        "text": "In the 2025-08-01 ALFRED vintage of the BLS seasonally adjusted US nonfarm payroll series, employment changed by +73,000 jobs in 2025-07 from the previous month.",
+        "detail": {
+          "series": "PAYEMS",
+          "vintage_date": "2025-08-01",
+          "month": "2025-07",
+          "change_jobs": 73000
+        }
+      },
+      {
+        "fact_id": "9d0fff24b71aaa500c441a11280f2b6828d4c78afe723226bfa568093ab584ed",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000034088/us-gaap/Assets.json",
+        "available_at": "2025-05-06T16:41:41Z",
+        "text": "XOM reported total assets of USD 451,908,000,000 at 2025-03-31 in SEC Form 10-Q filed 2025-05-05.",
+        "detail": {
+          "tag": "Assets",
+          "value": 451908000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-03-31",
+          "accession": "0000034088-25-000024",
+          "filing_date": "2025-05-05",
+          "accepted_at": "2025-05-05T16:41:41Z",
+          "filing_fact_id": "5c24aae7705ffb499d00ba17a7e9c0d2d3a60680315eb2ecd310bc0efd2f05a4"
+        }
+      },
+      {
+        "fact_id": "611defc85637d52b53d4db6fcbdbdc08a2e216bd2d0f9e081fabc2946de27c9c",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000034088/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-05-06T16:41:41Z",
+        "text": "XOM reported net income attributable to the parent of USD 7,713,000,000 from 2025-01-01 to 2025-03-31 in SEC Form 10-Q filed 2025-05-05.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 7713000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-03-31",
+          "accession": "0000034088-25-000024",
+          "filing_date": "2025-05-05",
+          "accepted_at": "2025-05-05T16:41:41Z",
+          "filing_fact_id": "5c24aae7705ffb499d00ba17a7e9c0d2d3a60680315eb2ecd310bc0efd2f05a4"
+        }
+      },
+      {
+        "fact_id": "262eb56c889e9908ee71d25d5d1cf6baa3bca94d4677c662e026fd496d68bc78",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000034088/us-gaap/Revenues.json",
+        "available_at": "2025-05-06T16:41:41Z",
+        "text": "XOM reported revenues of USD 83,130,000,000 from 2025-01-01 to 2025-03-31 in SEC Form 10-Q filed 2025-05-05.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 83130000000,
+          "unit": "USD",
+          "period_start": "2025-01-01",
+          "period_end": "2025-03-31",
+          "accession": "0000034088-25-000024",
+          "filing_date": "2025-05-05",
+          "accepted_at": "2025-05-05T16:41:41Z",
+          "filing_fact_id": "5c24aae7705ffb499d00ba17a7e9c0d2d3a60680315eb2ecd310bc0efd2f05a4"
+        }
+      },
+      {
+        "fact_id": "b5d2c846ebd890b914a8ad62daf3fbfa183487893226413253f96b96103ffe2e",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000034088/us-gaap/Assets.json",
+        "available_at": "2025-08-05T16:47:59Z",
+        "text": "XOM reported total assets of USD 447,597,000,000 at 2025-06-30 in SEC Form 10-Q filed 2025-08-04.",
+        "detail": {
+          "tag": "Assets",
+          "value": 447597000000,
+          "unit": "USD",
+          "period_start": "",
+          "period_end": "2025-06-30",
+          "accession": "0000034088-25-000042",
+          "filing_date": "2025-08-04",
+          "accepted_at": "2025-08-04T16:47:59Z",
+          "filing_fact_id": "b42ac27f6219db9a5e6d84200402c6671d0249fda0f18f7e351f5ae5f4bb00a2"
+        }
+      },
+      {
+        "fact_id": "d1acf94f3f2937b7748af5a39f4cfcbb21ef69a4ba5ac03185ff7896e9aa5008",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000034088/us-gaap/NetIncomeLoss.json",
+        "available_at": "2025-08-05T16:47:59Z",
+        "text": "XOM reported net income attributable to the parent of USD 7,082,000,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-08-04.",
+        "detail": {
+          "tag": "NetIncomeLoss",
+          "value": 7082000000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0000034088-25-000042",
+          "filing_date": "2025-08-04",
+          "accepted_at": "2025-08-04T16:47:59Z",
+          "filing_fact_id": "b42ac27f6219db9a5e6d84200402c6671d0249fda0f18f7e351f5ae5f4bb00a2"
+        }
+      },
+      {
+        "fact_id": "a8ea7ec4eac56a2e830eecf9b6e48d96f05380eb8982638cf569026b34c64aa1",
+        "role": "fundamentals",
+        "source": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000034088/us-gaap/Revenues.json",
+        "available_at": "2025-08-05T16:47:59Z",
+        "text": "XOM reported revenues of USD 81,506,000,000 from 2025-04-01 to 2025-06-30 in SEC Form 10-Q filed 2025-08-04.",
+        "detail": {
+          "tag": "Revenues",
+          "value": 81506000000,
+          "unit": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "accession": "0000034088-25-000042",
+          "filing_date": "2025-08-04",
+          "accepted_at": "2025-08-04T16:47:59Z",
+          "filing_fact_id": "b42ac27f6219db9a5e6d84200402c6671d0249fda0f18f7e351f5ae5f4bb00a2"
+        }
+      }
+    ]
+  }
+}

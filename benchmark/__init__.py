@@ -1,0 +1,1 @@
+"""Course report replication module."""
